@@ -1,0 +1,58 @@
+.card {
+  border: 2px solid teal;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  max-width: 300px;
+  margin: auto;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.fade-collapse-toggle {
+  border: none;
+  outline: none;
+  padding: 6px;
+  cursor: pointer;
+}
+
+.fade-collapse-toggle.expanded {
+  background-color: teal;
+  color: white;
+  transition: all 200ms ease-in-out;
+}
+
+.fade-collapse-outer {
+  display: grid;
+  overflow: hidden;
+  transition: grid-template-rows 400ms ease-in-out, opacity 400ms ease-in-out;
+}
+
+.fade-collapse-outer {
+  display: grid;
+  overflow: hidden;
+  transition: grid-template-rows 400ms ease-in-out, opacity 400ms ease-in-out;
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+
+.fade-collapse-outer.expanded {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.fade-collapse-inner {
+  min-height: 0;
+  transition: visibility 400ms ease-in-out;
+  visibility: hidden;
+}
+
+.fade-collapse-inner.expanded {
+  visibility: visible;
+}
